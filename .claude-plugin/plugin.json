@@ -1,0 +1,5 @@
+{
+  "name": "ask-first",
+  "description": "Claude asks every question it needs, in one round, before it writes anything.",
+  "author": { "name": "prathamd123" }
+}

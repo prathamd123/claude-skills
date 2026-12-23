@@ -1,0 +1,12 @@
+{
+  "name": "pratham-skills",
+  "description": "Shared Claude skills for daily team work.",
+  "owner": { "name": "prathamd123" },
+  "plugins": [
+    {
+      "name": "ask-first",
+      "source": "./",
+      "description": "Claude asks every question it needs, in one round, before it writes anything."
+    }
+  ]
+}
