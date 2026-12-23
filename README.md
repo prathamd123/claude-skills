@@ -20,6 +20,23 @@ claude plugin install ask-first@pratham-skills
 
 The `ask-first` plugin contains every skill above. Start a new session afterwards.
 
+## Third-party skills
+
+Copies of the open source skills we use, written by the authors below and kept under their own licenses. Each set is its own plugin. They may lag the originals, so install from the source repo for the latest version.
+
+| Plugin | Source | License | Skills |
+|--------|--------|---------|--------|
+| `ponytail` | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT | `ponytail`, `ponytail-audit`, `ponytail-debt`, `ponytail-gain`, `ponytail-help`, `ponytail-review` |
+| `caveman` | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | `cavecrew`, `caveman`, `caveman-commit`, `caveman-compress`, `caveman-discover`, `caveman-evidence-review`, `caveman-explore`, `caveman-help`, `caveman-learn`, `caveman-manage`, `caveman-optimize`, `caveman-review`, `caveman-setup`, `caveman-stats`, `investigate-first`, `lean-build`, `megacave`, `migration`, `safe-refactor`, `surgical-patch`, `ultracave`, `verify-and-stop` |
+| `ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | `banner-design`, `brand`, `design`, `design-system`, `slides`, `ui-styling`, `ui-ux-pro-max` |
+| `taste-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | MIT | `design-taste-frontend` |
+| `mattpocock-skills` | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | `code-review`, `diagnosing-bugs`, `git-guardrails-claude-code`, `implement`, `resolving-merge-conflicts`, `tdd` |
+| `emilkowalski-skills` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | `apple-design` |
+
+```bash
+claude plugin install ui-ux-pro-max@pratham-skills
+```
+
 ## Use
 
 ```

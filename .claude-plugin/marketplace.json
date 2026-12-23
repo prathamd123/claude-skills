@@ -1,12 +1,44 @@
 {
   "name": "pratham-skills",
   "description": "Shared Claude skills for daily team work.",
-  "owner": { "name": "prathamd123" },
+  "owner": {
+    "name": "prathamd123"
+  },
   "plugins": [
     {
       "name": "ask-first",
       "source": "./",
       "description": "Shared skills: ask-first, pr-review, address-pr-comments, dev-ip."
+    },
+    {
+      "name": "ponytail",
+      "source": "./third-party/ponytail",
+      "description": "Copy of skills from github.com/DietrichGebert/ponytail (MIT)."
+    },
+    {
+      "name": "caveman",
+      "source": "./third-party/caveman",
+      "description": "Copy of skills from github.com/JuliusBrussee/caveman (Apache-2.0)."
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": "./third-party/ui-ux-pro-max",
+      "description": "Copy of skills from github.com/nextlevelbuilder/ui-ux-pro-max-skill (MIT)."
+    },
+    {
+      "name": "taste-skill",
+      "source": "./third-party/taste-skill",
+      "description": "Copy of skills from github.com/Leonxlnx/taste-skill (MIT)."
+    },
+    {
+      "name": "mattpocock-skills",
+      "source": "./third-party/mattpocock-skills",
+      "description": "Copy of skills from github.com/mattpocock/skills (MIT)."
+    },
+    {
+      "name": "emilkowalski-skills",
+      "source": "./third-party/emilkowalski-skills",
+      "description": "Copy of skills from github.com/emilkowalski/skills (MIT)."
     }
   ]
 }
