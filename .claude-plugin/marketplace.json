@@ -6,7 +6,7 @@
     {
       "name": "ask-first",
       "source": "./",
-      "description": "Claude asks every question it needs, in one round, before it writes anything."
+      "description": "Shared skills: ask-first, pr-review, address-pr-comments, dev-ip."
     }
   ]
 }

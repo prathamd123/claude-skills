@@ -1,5 +1,5 @@
 {
   "name": "ask-first",
-  "description": "Claude asks every question it needs, in one round, before it writes anything.",
+  "description": "Shared skills: ask-first, pr-review, address-pr-comments, dev-ip.",
   "author": { "name": "prathamd123" }
 }
