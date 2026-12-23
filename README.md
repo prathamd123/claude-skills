@@ -8,7 +8,7 @@ Shared Claude skills for daily team work.
 
 ## Install (Claude Code)
 
-This repo is private, so you need access to it and a working GitHub login (`gh auth login`). Then run, once per device:
+Run once per device:
 
 ```bash
 claude plugin marketplace add prathamd123/claude-skills
